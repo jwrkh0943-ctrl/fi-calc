@@ -8,4 +8,4 @@ Ilmainen, selaimessa toimiva nettopalkkalaskuri Suomen vuoden 2026 verotukselle.
 - Vertailu vuoteen 2025 ja työhuonevähennyksen sekä ay-jäsenmaksun poiston vaikutus
 - Ei kirjautumista, ei lähetystä. Lähteet sivulla.
 
-Live: https://jwrkh0943-ctrl.github.io/fi-calc/
+Live: https://rulecalc.io/fi-calc/
