@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fi-FI">
+<head>
+<meta charset="utf-8">
+<title>Neljä palkkaa, yksi asteikko: 30 000, 45 000, 60 000 ja 85 000 euroa</title>
+<meta name="description" content="Valtion vero, kunnallisvero, eläke- ja muut maksut sekä netto neljällä palkkatasolla — ja mitä vuoden 2025 sääntöihin verrattuna muuttui.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b2e59">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b2e59'/%3E%3Ctext x='32' y='44' font-size='24' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EFI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+:root{--brand:#0b2e59;--brand-dark:#0b2e59;--accent:#1f6f8b;--accent-soft:#eaf4f7}
+@media (prefers-color-scheme:dark){:root{--brand:#a8c6e8;--brand-dark:#86a9d5;--accent:#7fd0e8;--accent-soft:#102a33}}
+@media(max-width:420px){
+  .result-tbl{font-size:12.3px}
+  .result-tbl th,.result-tbl td{padding:8px 3px}
+  .result-tbl small{font-size:10.4px}
+  .result-tbl td.r{white-space:nowrap}
+  .kpi dd{font-size:15px}
+}
+
+@media(max-width:560px){
+  .result-tbl{table-layout:fixed}
+  .result-tbl th,.result-tbl td{overflow-wrap:anywhere;word-break:break-word}
+  .result-tbl td.r{white-space:normal}
+  .tbl-wrap .srctbl{min-width:480px;font-size:12.4px}
+  .tbl-wrap .srctbl th,.tbl-wrap .srctbl td{padding:7px 6px}
+}
+</style>
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body>
+
+<a class="skip" href="./#laskuri">Siirry laskuriin</a>
+
+<header class="site-header">
+  <div class="head-inner">
+    <a class="brand" href="./"><span class="brand-mark">FI</span><span class="full">Palkkaverolaskuri 2026</span></a>
+    <nav class="nav" aria-label="Päävalikko">
+      <a href="./#laskuri" aria-current="page">Laskuri</a>
+      <a href="./#muutokset" class="opt">Muutokset</a>
+      <a href="./#saannot" class="opt">Säännöt</a>
+      <a href="./#ukk">UKK</a>
+      <a href="./#lahteet">Lähteet</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Suomi · Esimerkit · 7.12.2026</span>
+  <h1>Neljä palkkaa, yksi asteikko</h1>
+  <p class="lede">Kaikki luvut tulevat <a href="./">laskurin</a> moottorista: vuoden 2026 valtion veroasteikko, kunnallisvero 7,50 %, ei kirkollisveroa, 750 euron tulonhankkimisvähennys, työtulovähennys ja vuoden 2026 maksut.</p>
+  <nav class="g-nav" aria-label="Oppaan sivut">
+    <a href="./">Laskuri</a>
+    <a href="./palkkavero-2026-opas.html">Opas</a>
+    <a href="./palkkavero-2026-esimerkit.html" aria-current="page">Esimerkit</a>
+    <a href="./palkkavero-2026-kysymykset.html">Kysymykset</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>30 000 € — matala palkka, vähennysten varassa</h2>
+  <ol class="g-step">
+    <li><b>Puhdas ansiotulo.</b> 30 000 − 750 = <b>29 250 €</b>.</li>
+    <li><b>Valtion vero.</b> 22 000 × 12,64 % + 7 250 × 19 % = 2 780,80 + 1 377,50 = 4 158,30 €, josta työtulovähennys poistaa suurimman osan.</li>
+    <li><b>Työtulovähennys.</b> Enintään 3 430 €; tässä palkassa se on 3 430 €, koska puhdas tulo on alle 35 000 €.</li>
+    <li><b>Valtion vero vähennyksen jälkeen.</b> <b>728 €</b>.</li>
+    <li><b>Kunnallisvero.</b> Perusvähennys on tässä nolla, koska se pienenee kokonaan 4 265 euron rajan yläpuolella: 29 250 × 7,50 % = <b>2 194 €</b>.</li>
+    <li><b>Maksut.</b> Eläke 2 190 €, työttömyys 267 €, sairausvakuutus 594 € = <b>3 051 €</b>.</li>
+    <li><b>Netto.</b> <b>23 867 €</b> vuodessa, <b>1 989 €</b> kuukaudessa.</li>
+  </ol>
+  <p>Vuoden 2025 sääntöihin verrattuna netto on 208 € suurempi. Ero syntyy lähinnä asteikon alaosan muutoksista, ei työhuonevähennyksen poistumisesta — sitä ei tässä esimerkissä ollut käytössä.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>45 000 € — työtulovähennys alkaa pienentyä</h2>
+  <ol class="g-step">
+    <li><b>Puhdas ansiotulo.</b> 44 250 €.</li>
+    <li><b>Valtion vero ennen vähennyksiä.</b> 11 053,55 + (44 250 − 52 100) → ei ylitä 52 100:tä, joten vero lasketaan 40 100:n portaalta: 7 063,55 + 4 150 × 33,25 % = 7 063,55 + 1 379,88 = 8 443,43 €.</li>
+    <li><b>Työtulovähennys.</b> 3 430 − (44 250 − 35 000) × 2 % = 3 430 − 185 = <b>3 245 €</b>.</li>
+    <li><b>Valtion vero.</b> <b>5 198 €</b>.</li>
+    <li><b>Kunnallisvero.</b> 44 250 × 7,50 % = <b>3 319 €</b>; perusvähennys on nolla jo tässä tulossa.</li>
+    <li><b>Maksut.</b> <b>4 576 €</b> (eläke 3 285 €, työttömyys 401 €, sairausvakuutus 891 €).</li>
+    <li><b>Netto.</b> <b>31 746 €</b>, eli <b>2 646 €</b> kuukaudessa.</li>
+  </ol>
+  <p>Vuoteen 2025 verrattuna netto on 296 € suurempi — tässä palkkaluokassa muutos on suurin, koska vuoden 2025 asteikossa 31 500 euron jälkeen vero nousi 30,25 prosenttiin, kun vuoden 2026 asteikossa se nousee vasta 32 600 eurossa.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>60 000 € — ylin porras alkaa vaikuttaa</h2>
+  <ol class="g-step">
+    <li><b>Puhdas ansiotulo.</b> 59 250 €.</li>
+    <li><b>Valtion vero.</b> 11 053,55 + (59 250 − 52 100) × 37,5 % = 11 053,55 + 2 681,25 = 13 734,80 €.</li>
+    <li><b>Työtulovähennys.</b> 3 430 − (59 250 − 35 000) × 2 % = 2 945 €.</li>
+    <li><b>Valtion vero vähennyksen jälkeen.</b> <b>10 616 €</b>.</li>
+    <li><b>Kunnallisvero ja maksut.</b> 4 444 € ja 6 102 €.</li>
+    <li><b>Netto.</b> <b>38 678 €</b>, eli <b>3 223 €</b> kuukaudessa.</li>
+  </ol>
+  <p>Vuoteen 2025 verrattuna netto on 121 € suurempi. Ero on pienempi kuin 45 000 euron kohdalla, koska vuoden 2025 asteikossa tämän tulon veroaste oli 30,25 % aina 52 100 euroon asti ja 34 % siitä ylöspäin — uusi asteikko kiristää hieman juuri tätä aluetta.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>85 000 € — rajavero lähellä 50:tä prosenttia</h2>
+  <ol class="g-step">
+    <li><b>Puhdas ansiotulo.</b> 84 250 €.</li>
+    <li><b>Valtion vero.</b> 11 053,55 + 32 150 × 37,5 % = 11 053,55 + 12 056,25 = 23 109,80 €.</li>
+    <li><b>Työtulovähennys.</b> 3 430 − 49 250 × 2 % = 0 € (vähennys on jo nollassa).</li>
+    <li><b>Valtion vero.</b> <b>19 991 €</b>.</li>
+    <li><b>Kunnallisvero.</b> 6 319 €.</li>
+    <li><b>Maksut.</b> Eläke 6 205 €, työttömyys 757 €, sairausvakuutus 1 683 € = <b>8 644 €</b>.</li>
+    <li><b>Netto.</b> <b>49 886 €</b>, eli <b>4 157 €</b> kuukaudessa.</li>
+  </ol>
+  <p>Tässä palkassa netto on 26 € <i>pienempi</i> kuin vuonna 2025. Syy on asteikon yläpää: vuonna 2025 vero oli 41,75 % 88 200 euroon asti, kun vuonna 2026 se on 37,5 % — mutta työtulovähennys ehti poistua kokonaan, joten sen tuoma alennus puuttuu kokonaan. Kokonaisuus kääntyy hieman tappiolliseksi juuri tällä tasolla.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Neljä palkkaa taulukossa</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Bruttopalkka</th><th class="r">Valtion vero</th><th class="r">Kunnallisvero</th><th class="r">Maksut</th><th class="r">Netto</th><th class="r">Kuukaudessa</th><th class="r">Ero 2025</th></tr></thead>
+    <tbody>
+      <tr><td>30 000 €</td><td class="r">728</td><td class="r">2 194</td><td class="r">3 051</td><td class="r">23 867</td><td class="r">1 989</td><td class="r">+208</td></tr>
+      <tr><td>45 000 €</td><td class="r">5 198</td><td class="r">3 319</td><td class="r">4 576</td><td class="r">31 746</td><td class="r">2 646</td><td class="r">+296</td></tr>
+      <tr><td>60 000 €</td><td class="r">10 616</td><td class="r">4 444</td><td class="r">6 102</td><td class="r">38 678</td><td class="r">3 223</td><td class="r">+121</td></tr>
+      <tr><td>85 000 €</td><td class="r">19 991</td><td class="r">6 319</td><td class="r">8 644</td><td class="r">49 886</td><td class="r">4 157</td><td class="r">−26</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Euroa vuodessa. Kunnallisvero 7,50 %, ei kirkollisveroa, ei lapsia, ikä 30–64. YLE-vero sisältyy veroihin, ei maksuihin.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Mitä esimerkit kertovat</h2>
+  <p>Ensimmäinen havainto: muutos ei ole sama kaikilla tulotasoilla. Suurin hyöty on 40 000–50 000 euron kohdalla, jossa asteikon kolmas porras siirtyi ylöspäin. Korkeilla tuloilla uusi 37,5 prosentin ylin porras on matalampi kuin vanha 44,25 %, mutta vähennysten poistuminen syö osan hyödystä.</p>
+  <p>Toinen havainto: työtulovähennys on tärkeämpi kuin asteikko matalilla palkoilla. 30 000 euron esimerkissä valtion vero putoaa 4 158 eurosta 728 euroon pelkän vähennyksen takia. Ilman sitä netto olisi lähes 3 500 euroa pienempi.</p>
+  <p>Kolmas havainto: kunnallisveron osuus kasvaa tulon mukana tasaisesti, koska se ei ole progressiivinen. 85 000 euron palkassa se on 6 319 € — enemmän kuin valtion vero oli 45 000 euron palkassa.</p>
+  <p>Kokeile omaa palkkaasi ja kuntaasi <a href="./">laskurissa</a>; se näyttää myös rajaveroasteen ja eron vuoteen 2025.</p>
+</section>
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Palkkaverolaskuri 2026</h4>
+        <p class="foot-note">Ilmainen, selaimessa toimiva palkkaverolaskuri suomalaisille palkansaajille. Ei tiliä, ei lähetystä.</p>
+      </div>
+      <div>
+        <h4>Tällä sivulla</h4>
+        <ul>
+          <li><a href="#laskuri">Nettopalkkalaskuri</a></li>
+          <li><a href="#muutokset">Vuoden 2026 muutokset</a></li>
+          <li><a href="#saannot">Laskennan säännöt</a></li>
+          <li><a href="#ukk">Usein kysytyt</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Muita työkaluja</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">Kaikki työkalut</a></li>
+          <li><a href="https://rulecalc.io/nz-calc/">KiwiSaver Pay Lab</a></li>
+          <li><a href="https://rulecalc.io/ie-calc/">FutureFund Lab IE</a></li>
+          <li><a href="https://rulecalc.io/dk-calc/">Lønklar DK</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">© 2026 Palkkaverolaskuri 2026. Yleistä tietoa, ei vero- tai talousneuvontaa. Luvut tarkistettu 4.12.2026 Verohallinnon, STM:n ja Veronmaksajien julkaisuista. <a href="https://rulecalc.io/privacy.html">Tietosuoja</a> · <a href="privacy.html">Sivuston tietosuoja</a></p>
+  </div>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Sarjat ja tulostettavat pulmakirjat</a><span style="opacity:.7"> · Gumroad</span></p>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Sivuston tiedot" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">Tietoja</a> &middot; <a href="https://rulecalc.io/en/terms.html">Käyttöehdot</a> &middot; <a href="https://rulecalc.io/en/contact.html">Yhteystiedot</a></nav>
+</footer>
+</body>
+</html>
